@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\model\\usuariosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\usuariosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\model\\tiendamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\tiendamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\model\\rolesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\rolesmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|c:\\users\\huesped\\documents\\uniandes-ingerieria\\aplicaciones web\\proyectoangular\\angular\\angularapp\\angularapp.server\\model\\categoriamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E626AE7-72D9-4121-8F1A-2FFD730E3172}|AngularApp.Server\\AngularApp.Server.csproj|solutionrelative:angularapp.server\\model\\categoriamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "AngularApp.Server\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswI4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T03:02:28.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuariosModel.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\UsuariosModel.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\UsuariosModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\UsuariosModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA4wBwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:56:02.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "AngularApp.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\appsettings.json",
+              "RelativeToolTip": "AngularApp.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T02:47:27.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Program.cs",
+              "RelativeToolTip": "AngularApp.Server\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:47:15.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "AngularApp.Server\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:36:38.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TiendaController.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\TiendaController.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\TiendaController.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\TiendaController.cs",
+              "RelativeToolTip": "AngularApp.Server\\Controllers\\TiendaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:25:29.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Data\\ServerDbContext.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Data\\ServerDbContext.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Data\\ServerDbContext.cs",
+              "RelativeToolTip": "AngularApp.Server\\Data\\ServerDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:24:51.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TiendaModel.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\TiendaModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\TiendaModel.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\TiendaModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\TiendaModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:24:19.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RolesModel.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\RolesModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\RolesModel.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\RolesModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\RolesModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:23:46.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriaModel.cs",
+              "DocumentMoniker": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\CategoriaModel.cs",
+              "RelativeDocumentMoniker": "AngularApp.Server\\Model\\CategoriaModel.cs",
+              "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Model\\CategoriaModel.cs",
+              "RelativeToolTip": "AngularApp.Server\\Model\\CategoriaModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:23:30.766Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

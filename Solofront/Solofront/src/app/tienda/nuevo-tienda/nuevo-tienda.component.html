@@ -1,0 +1,55 @@
+<div class="container">
+  <h1>{{ titulo_formulario }}</h1>
+  <form [formGroup]="tiendaforms" (ngSubmit)="guardarTienda()" novalidate>
+    <div class="form-group">
+      <label for="nombres">Nombre</label>
+      <input
+        formControlName="nombres"
+        type="text"
+        class="form-control"
+        id="nombres"
+        placeholder="Nombres"
+      />
+      <div
+        class="invalid-feedback d-block"
+        *ngIf="
+          tiendaforms.get('nombres')?.touched &&
+          tiendaforms.get('nombres')?.invalid
+        "
+      >
+        El nombre es requerido.
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="direccion">Direccion</label>
+      <input
+        formControlName="direccion"
+        type="text"
+        class="form-control"
+        id="direccion"
+        placeholder="direccion"
+      />
+      <p class="help-block">Ingrese la direccion</p>
+    </div>
+    <div class="form-group">
+      <label for="telefono">Telefono</label>
+      <input
+        formControlName="telefono"
+        type="text"
+        class="form-control"
+        id="telefono"
+        placeholder="telefono"
+      />
+      <p class="help-block">Ingrese el telefono</p>
+    </div>
+    <button
+      type="submit"
+      class="btn btn-primary"
+      [disabled]="!tiendaforms.valid"
+    >
+      Guardar
+    </button>
+
+    <button class="btn btn-secondary" routerLink="/">Cancelar</button>
+  </form>
+</div>

@@ -1,0 +1,4 @@
+Z:\Uniandes\Estudiantes\Aplicaciones Web\MS2025\Angular\AngularApp\angularapp.client\obj\Debug\angularapp.client.esproj.CoreCompileInputs.cache
+E:\Ingeniería_Software\UniAndes\6to Semestre\Aplicaciones Web\web-main\Angular\AngularApp\angularapp.client\obj\Debug\angularapp.client.esproj.CoreCompileInputs.cache
+E:\Ingeniería_Software\UniAndes\6to Semestre\Aplicaciones Web\web-main2\Angular\AngularApp\angularapp.client\obj\Debug\angularapp.client.esproj.CoreCompileInputs.cache
+C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\Angular\AngularApp\angularapp.client\obj\Debug\angularapp.client.esproj.CoreCompileInputs.cache
