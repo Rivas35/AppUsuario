@@ -1,45 +1,64 @@
-<!-- Navbar Start -->
 <div class="container-fluid sticky-top">
   <div class="container">
-    <nav
-      class="navbar navbar-expand-lg navbar-light border-bottom border-2 border-white"
-    >
-      <a href="index.html" class="navbar-brand">
+    <nav class="navbar navbar-expand-lg navbar-light border-bottom border-2 border-white">
+      <a routerLink="/" class="navbar-brand">
         <h1>iSTUDIO</h1>
       </a>
+      
+      <!-- Botón toggler modificado para Angular -->
       <button
         type="button"
         class="navbar-toggler ms-auto me-0"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarCollapse"
+        (click)="toggleNavbar()"
+        aria-controls="navbarCollapse"
       >
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <div class="navbar-nav ms-auto">
-          <a href="index.html" class="nav-item nav-link active">Home</a>
-          <a routerLink="/tienda" class="nav-item nav-link">Tienda</a>
-          <a [routerLink]="['/admin/admin']" class="nav-item nav-link">Usuarios</a>
-          <a routerLink="/admin/roles" class="nav-item nav-link">Roles</a>
-          <a routerLink="/admin/accesos" class="nav-item nav-link">Accesos</a>
+      
+      <!-- Navbar collapse con *ngIf -->
+      <div class="collapse navbar-collapse" [class.show]="isNavbarOpen" id="navbarCollapse">
+        
+        <!-- Menú para usuarios autenticados -->
+        <div class="navbar-nav ms-auto" *ngIf="authService.isLoggedIn()">
+          <a routerLink="/" class="nav-item nav-link" routerLinkActive="active">Home</a>
+          <a routerLink="/tienda" class="nav-item nav-link" routerLinkActive="active">Tienda</a>
+          <a routerLink="/clientes" class="nav-item nav-link" routerLinkActive="active">Clientes</a>
+          
+          <!-- Dropdown de Administración con Angular -->
           <div class="nav-item dropdown">
-            <a
-              href="#!"
-              class="nav-link dropdown-toggle"
-              data-bs-toggle="dropdown"
-              >Pages</a
-            >
-            <div class="dropdown-menu bg-light mt-2">
-              <a href="feature.html" class="dropdown-item">Features</a>
-              <a href="team.html" class="dropdown-item">Our Team</a>
-              <a href="testimonial.html" class="dropdown-item">Testimonial</a>
-              <a href="404.html" class="dropdown-item">404 Page</a>
+            <button class="nav-link dropdown-toggle" (click)="toggleAdminDropdown()">
+              Administración
+            </button>
+            <div class="dropdown-menu bg-light mt-2" [class.show]="isAdminDropdownOpen">
+              <a routerLink="/admin/usuarios" class="dropdown-item" routerLinkActive="active">Usuarios</a>
+              <a routerLink="/admin/roles" class="dropdown-item" routerLinkActive="active">Roles</a>
+              <a routerLink="/admin/accesos" class="dropdown-item" routerLinkActive="active">Accesos</a>
             </div>
           </div>
+          
+          <a href="contact.html" class="nav-item nav-link">Contact</a>
+        </div>
+
+        <!-- Información del usuario y logout -->
+        <div class="navbar-nav ms-auto" *ngIf="authService.isLoggedIn()">
+          <div class="nav-item dropdown">
+            <button class="nav-link dropdown-toggle" (click)="toggleUserDropdown()">
+              👤 {{ authService.getCurrentUser()?.nombre || 'Usuario' }}
+            </button>
+            <div class="dropdown-menu bg-light mt-2" [class.show]="isUserDropdownOpen">
+              <span class="dropdown-item-text">Bienvenido</span>
+              <div class="dropdown-divider"></div>
+              <button class="dropdown-item" (click)="logout()">Cerrar Sesión</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menú para usuarios NO autenticados -->
+        <div class="navbar-nav ms-auto" *ngIf="!authService.isLoggedIn()">
+          <a routerLink="/login" class="nav-item nav-link" routerLinkActive="active">Iniciar Sesión</a>
           <a href="contact.html" class="nav-item nav-link">Contact</a>
         </div>
       </div>
     </nav>
   </div>
 </div>
-<!-- Navbar End -->

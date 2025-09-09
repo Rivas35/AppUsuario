@@ -968,3 +968,4 @@ C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\
 C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\AngularApp.Server.pdb
 C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\AngularApp.Server.genruntimeconfig.cache
 C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\ref\AngularApp.Server.dll
+C:\Users\Huesped\Documents\UNIANDES-INGERIERIA\APLICACIONES WEB\ProyectoAngular\Angular\AngularApp\AngularApp.Server\obj\Debug\net8.0\AngularApp.Server.sourcelink.json

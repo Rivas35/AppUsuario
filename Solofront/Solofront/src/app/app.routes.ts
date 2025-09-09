@@ -4,62 +4,65 @@ import { UsuariosComponent } from './Administracion/usuarios/usuarios.component'
 import { RolesComponent } from './Administracion/roles/roles.component';
 import { AccesosComponent } from './Administracion/accesos/accesos.component';
 import { NuevoClienteComponent } from './cliente/nuevo-cliente/nuevo-cliente.component';
-import { LoginComponent } from './auth/login.component';
-import { RegisterComponent } from './auth/register.component';
 import { TiendaComponent } from './tienda/tienda.component';
 import { NuevoTiendaComponent } from './tienda/nuevo-tienda/nuevo-tienda.component';
+import { authGuard } from './guards/auth.guard';
+import { LoginComponent } from './login/login.component';
 
 export const routes: Routes = [
+   {
+    path: 'login',
+    component: LoginComponent,
+    pathMatch: 'full',
+  },
   {
     path: '',
+    redirectTo: 'login', // ← Redirige a login por defecto
+    pathMatch: 'full'
+  },
+  {
+    path: 'clientes',
     component: ClienteComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
     path: 'nuevo-cliente',
     component: NuevoClienteComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
     path: 'editar-cliente/:parametro',
     component: NuevoClienteComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
     path: 'tienda',
     component: TiendaComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
     path: 'nuevo-tienda',
     component: NuevoTiendaComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   {
     path: 'editar-tienda/:parametro',
     component: NuevoTiendaComponent,
+    canActivate: [authGuard],
     pathMatch: 'full',
   },
   // --- Categorías (lazy) ---
 {
-  path: 'categorias',
-  loadComponent: () => import('./categoria/categoria.component').then(m => m.CategoriaComponent),
-},
-{
-  path: 'categorias/nuevo',
-  loadComponent: () => import('./categoria/nuevo-categoria/nuevo-categoria.component').then(m => m.NuevoCategoriaComponent),
-},
-{
-  path: 'categorias/editar/:parametro',
-  loadComponent: () => import('./categoria/nuevo-categoria/nuevo-categoria.component').then(m => m.NuevoCategoriaComponent),
-},
- { path: 'login', loadComponent: () => import('./auth/login.component').then(m => m.LoginComponent) },
-  { path: 'register', loadComponent: () => import('./auth/register.component').then(m => m.RegisterComponent) },
-  {
     path: 'admin',
+    canActivate: [authGuard],
     children: [
       {
-        path: 'admin',
+        path: 'usuarios',
         component: UsuariosComponent,
       },
       {
@@ -72,5 +75,9 @@ export const routes: Routes = [
       },
     ],
   },
+  {
+    path: '**',
+    redirectTo: 'login'
+  }
   
 ];

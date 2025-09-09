@@ -1,46 +1,78 @@
-import { Component, OnInit, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, HostListener } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { AuthService } from '../Services/auth.service';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-menu',
   standalone: true,
-  imports: [CommonModule, RouterLink, RouterLinkActive],
+  imports: [RouterLink, RouterLinkActive, CommonModule],
   templateUrl: './menu.component.html',
-  styleUrl: './menu.component.css',
+  styleUrl: './menu.component.css'
 })
-export class MenuComponent implements OnInit {
-  private auth = inject(AuthService);
-  private router = inject(Router);
+export class MenuComponent {
+  // ✅ AGREGA ESTAS PROPIEDADES
+  isNavbarOpen = false;
+  isDropdownOpen = false;
+  isAdminDropdownOpen = false;
+  isUserDropdownOpen = false;
 
-  menuOpen = false;
-  loading = true;
-  nombre: string | null = null;
-  cerrando = false;
+  constructor(
+    public authService: AuthService,
+    private router: Router
+  ) {}
 
-  ngOnInit(): void {
-    // 1) Sincroniza el estado con la cookie al cargar
-    this.auth.session().subscribe({
-      // la session() ya hace next() al subject; acá solo bajamos el loading
-      next: () => { this.loading = false; },
-      error: () => { this.loading = false; }
-    });
-
-    // 2) Escucha cambios de login/logout sin recargar
-    this.auth.nombre$.subscribe(n => {
-      this.nombre = n;
-    });
+  // ✅ AGREGA ESTOS MÉTODOS
+  toggleNavbar(): void {
+    this.isNavbarOpen = !this.isNavbarOpen;
   }
 
-  toggleMenu() { this.menuOpen = !this.menuOpen; }
-  closeMenu()  { this.menuOpen = false; }
+  toggleDropdown(): void {
+    this.isDropdownOpen = !this.isDropdownOpen;
+  }
 
-  salir() {
-    this.cerrando = true;
-    this.auth.logout().subscribe({
-      next: () => { this.cerrando = false; this.router.navigate(['/login']); },
-      error: () => { this.cerrando = false; this.router.navigate(['/login']); }
-    });
+  toggleAdminDropdown(): void {
+    this.isAdminDropdownOpen = !this.isAdminDropdownOpen;
+    // Cierra otros dropdowns al abrir este
+    if (this.isAdminDropdownOpen) {
+      this.isUserDropdownOpen = false;
+    }
+  }
+
+  toggleUserDropdown(): void {
+    this.isUserDropdownOpen = !this.isUserDropdownOpen;
+    // Cierra otros dropdowns al abrir este
+    if (this.isUserDropdownOpen) {
+      this.isAdminDropdownOpen = false;
+    }
+  }
+
+  logout(): void {
+    // Cierra todos los dropdowns al hacer logout
+    this.isDropdownOpen = false;
+    this.isAdminDropdownOpen = false;
+    this.isUserDropdownOpen = false;
+    this.isNavbarOpen = false;
+    
+    this.authService.logout();
+    this.router.navigate(['/login']);
+  }
+
+  // ✅ Maneja clics fuera de los dropdowns para cerrarlos
+  @HostListener('document:click', ['$event'])
+  onDocumentClick(event: MouseEvent): void {
+    const target = event.target as HTMLElement;
+    
+    // Cierra dropdowns si se hace clic fuera de ellos
+    if (!target.closest('.dropdown')) {
+      this.isDropdownOpen = false;
+      this.isAdminDropdownOpen = false;
+      this.isUserDropdownOpen = false;
+    }
+    
+    // Cierra navbar si se hace clic fuera (en móvil)
+    if (!target.closest('.navbar') && !target.closest('.navbar-toggler')) {
+      this.isNavbarOpen = false;
+    }
   }
 }

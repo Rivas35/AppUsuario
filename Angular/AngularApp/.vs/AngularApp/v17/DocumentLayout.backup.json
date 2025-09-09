@@ -112,7 +112,7 @@
               "RelativeDocumentMoniker": "AngularApp.Server\\Controllers\\UsuarioController.cs",
               "ToolTip": "C:\\Users\\Huesped\\Documents\\UNIANDES-INGERIERIA\\APLICACIONES WEB\\ProyectoAngular\\Angular\\AngularApp\\AngularApp.Server\\Controllers\\UsuarioController.cs",
               "RelativeToolTip": "AngularApp.Server\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAAswI4AAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswFcAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-09T03:02:28.21Z",
               "EditorCaption": ""
@@ -127,8 +127,7 @@
               "RelativeToolTip": "AngularApp.Server\\Model\\UsuariosModel.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAA4wBwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:56:02.008Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:56:02.008Z"
             },
             {
               "$type": "Document",
@@ -140,8 +139,7 @@
               "RelativeToolTip": "AngularApp.Server\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-09T02:47:27.823Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:47:27.823Z"
             },
             {
               "$type": "Document",
@@ -153,8 +151,7 @@
               "RelativeToolTip": "AngularApp.Server\\Program.cs",
               "ViewState": "AgIAACIAAAAAAAAAAAAUwDMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:47:15.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:47:15.474Z"
             },
             {
               "$type": "Document",
@@ -166,8 +163,7 @@
               "RelativeToolTip": "AngularApp.Server\\Controllers\\ClientesController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:36:38.934Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:36:38.934Z"
             },
             {
               "$type": "Document",
@@ -179,8 +175,7 @@
               "RelativeToolTip": "AngularApp.Server\\Controllers\\TiendaController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:25:29.439Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:25:29.439Z"
             },
             {
               "$type": "Document",
@@ -192,8 +187,7 @@
               "RelativeToolTip": "AngularApp.Server\\Data\\ServerDbContext.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:24:51.168Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:24:51.168Z"
             },
             {
               "$type": "Document",
@@ -205,8 +199,7 @@
               "RelativeToolTip": "AngularApp.Server\\Model\\TiendaModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:24:19.126Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:24:19.126Z"
             },
             {
               "$type": "Document",
@@ -218,8 +211,7 @@
               "RelativeToolTip": "AngularApp.Server\\Model\\RolesModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:23:46.235Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:23:46.235Z"
             },
             {
               "$type": "Document",
@@ -231,8 +223,7 @@
               "RelativeToolTip": "AngularApp.Server\\Model\\CategoriaModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T02:23:30.766Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T02:23:30.766Z"
             }
           ]
         }
